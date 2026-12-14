@@ -1,5 +1,8 @@
 # OrbitHire — Interactive Job Application Command Center
 
+**Live Demo:** [https://orbit-hire-ten.vercel.app/](https://orbit-hire-ten.vercel.app/)  
+**Repository:** [https://github.com/poojakalukhe2003/OrbitHire](https://github.com/poojakalukhe2003/OrbitHire)
+
 **OrbitHire** is a modern, responsive **Job Application Tracker Dashboard** built with **Next.js (App Router), React 19, TypeScript, Tailwind CSS, and Framer Motion**.
 
 Instead of a static spreadsheet or plain CRUD list, OrbitHire acts as a personal **Career Command Center**—tracking application stages, calculating a live **Search Health Index**, surfacing follow-up and interview reminders, and visualizing skill-match readiness across every role.
@@ -95,8 +98,8 @@ src/
 
 ### Run Locally
 ```bash
-git clone <your-repository-url>
-cd job-application-tracker
+git clone https://github.com/poojakalukhe2003/OrbitHire.git
+cd OrbitHire
 npm install
 npm run dev
 ```

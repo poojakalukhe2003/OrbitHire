@@ -20,9 +20,17 @@
 # production
 /build
 
-# misc
+# misc & OS files
 .DS_Store
+Thumbs.db
 *.pem
+*.log
+*.local
+
+# IDE / editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
 
 # debug
 npm-debug.log*
